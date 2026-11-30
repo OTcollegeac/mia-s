@@ -1,0 +1,16 @@
+Index
+About
+Basket
+Orders
+
+
+About Card: partial-frame
+Card Container: partial-frame
+basket: null
+navbar: partial-frame
+
+
+
+Deployment:
+Dockerfile -> Buildable
+Runnable -> Expected / Functional
