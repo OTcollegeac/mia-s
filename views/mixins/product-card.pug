@@ -1,0 +1,7 @@
+mixin product-card(product)
+    .product-card
+        if product.image
+            img(src=product.image, alt=product.imageAlt)
+        h2= product.name
+        p= product.desc
+        span.price= product.price

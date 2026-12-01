@@ -1,0 +1,6 @@
+include ../mixins/product-card.pug
+.products-container
+    h1 Products
+    .products-grid
+        each product in products
+            +product-card(product)
