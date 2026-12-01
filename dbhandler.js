@@ -8,6 +8,7 @@ db.exec(`
     desc TEXT,
     image TEXT,
     imageAlt TEXT,
+    status TEXT,
     price REAL,
     name TEXT
     )
@@ -21,9 +22,9 @@ function getAllProducts() {
     return products;
 }
 
-function addProduct(name, desc, image, imageAlt, price) {
-    const stmt = db.prepare('INSERT INTO products (name, desc, image, imageAlt, price) VALUES (?, ?, ?, ?, ?)');
-    const info = stmt.run(name, desc, image, imageAlt, price);
+function addProduct(name, desc, image, imageAlt, status, price) {
+    const stmt = db.prepare('INSERT INTO products (name, desc, image, imageAlt, status, price) VALUES (?, ?, ?, ?, ?, ?)');
+    const info = stmt.run(name, desc, image, imageAlt, status, price);
     return info.lastInsertRowid;
 }
 

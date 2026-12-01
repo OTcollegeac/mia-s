@@ -1,6 +1,10 @@
+style
+    include ../../public/css/pages/products.css
 include ../mixins/product-card.pug
 .products-container
     h1 Products
     .products-grid
         each product in products
             +product-card(product)
+
+script(src='/client-scripts/order.js')

@@ -1,0 +1,13 @@
+include ../structural/header.pug
+h1 management
+form(id='managementForm')
+    input(type='text', name='name', placeholder='Name')
+    input(type='text', name='description', placeholder='Description')
+    input(type='text', name='image', placeholder='Image URL')
+    input(type='text', name='imageAlt', placeholder='Image Alt Text')
+    input(type='text', name='status', placeholder='Status')
+    input(type='number', name='price', placeholder='Price', step='0.01')
+    button(type='submit' id='management-submit') Submit
+    p(id='management-form-status')
+
+script(src='/protected/manage.js')

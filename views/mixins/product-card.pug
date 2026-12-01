@@ -1,7 +1,17 @@
 mixin product-card(product)
     .product-card
-        if product.image
-            img(src=product.image, alt=product.imageAlt)
-        h2= product.name
-        p= product.desc
-        span.price= product.price
+        if product.status ==='active'
+            if product.image
+                img(src=product.image, alt=product.imageAlt)
+            h2= product.name
+            p= product.desc
+            span.price= product.price
+            button(onclick="addToCart('" + product.pid + "')") Add to Cart
+        else
+            .product-card-unavailable
+                if product.image
+                    img(src=product.image, alt=product.imageAlt)
+                h2= product.name
+                p= product.desc
+                span.price= product.price
+                p This product is currently unavailable.
