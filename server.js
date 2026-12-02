@@ -31,6 +31,8 @@ app.use('/', indexRouter);
 app.use('/about',aboutRouter);
 app.use('/management', managementRouter);
 
+app.use('/protected/manage.js',express.static(path.join(__dirname, '/protected/manage.js')));
+
 
 
 

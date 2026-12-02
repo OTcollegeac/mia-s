@@ -1,6 +1,6 @@
 mixin product-card(product)
     .product-card
-        if product.status ==='active'
+        if product.status ==='active' | product.status === 'available'
             if product.image
                 img(src=product.image, alt=product.imageAlt)
             h2= product.name

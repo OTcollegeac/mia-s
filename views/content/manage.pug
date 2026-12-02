@@ -1,6 +1,6 @@
 include ../structural/header.pug
 h1 management
-form(id='managementForm')
+form(id='managementForm' on)
     input(type='text', name='name', placeholder='Name')
     input(type='text', name='description', placeholder='Description')
     input(type='text', name='image', placeholder='Image URL')
@@ -9,5 +9,10 @@ form(id='managementForm')
     input(type='number', name='price', placeholder='Price', step='0.01')
     button(type='submit' id='management-submit') Submit
     p(id='management-form-status')
+
+include ../mixins/product-list.pug
+ul#product-list
+    for product in products
+        +product-li(product)
 
 script(src='/protected/manage.js')
