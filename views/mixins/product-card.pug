@@ -6,7 +6,9 @@ mixin product-card(product)
             h2= product.name
             p= product.desc
             span.price= product.price
-            button(onclick="addToCart('" + product.pid + "')") Add to Cart
+            button(onclick="addToCart('" + product.pid + "')") +
+            button(onclick="removeFromCart('" + product.pid +"')") -
+            span(id=product.pid) 0
         else
             .product-card-unavailable
                 if product.image

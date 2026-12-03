@@ -28,5 +28,11 @@ function addProduct(name, desc, image, imageAlt, status, price) {
     return info.lastInsertRowid;
 }
 
-module.exports = {db,getAllProducts,addProduct}
+function deleteProduct(pid) {
+    const stmt = db.prepare('DELETE FROM products WHERE pid = ?');
+    const info = stmt.run(pid);
+    return info.changes;
+}
+
+module.exports = {db,getAllProducts,addProduct,deleteProduct};
 
