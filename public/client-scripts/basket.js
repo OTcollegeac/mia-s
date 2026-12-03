@@ -1,3 +1,5 @@
+sessionStorage.clear()
+
 function addToCart(productId) {
 
     console.log(sessionStorage.length)

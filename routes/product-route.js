@@ -10,5 +10,7 @@ router.get('/', async (req, res) => {
     res.render('content/products', {products: await products});
 });
 
-
+router.post('/', (req,res) => {
+    console.log(req.body)
+})
 module.exports = router;

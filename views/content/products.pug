@@ -6,5 +6,6 @@ include ../mixins/product-card.pug
     .products-grid
         each product in products
             +product-card(product)
-
+button(onclick='order()')
 script(src='/client-scripts/basket.js')
+script(src='/client-scripts/order.js')
